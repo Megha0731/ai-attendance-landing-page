@@ -30,7 +30,7 @@ h1,
 h2,
 h3,
 h4 {
-    font-family: 'Climate Crisis', sans-serif;
+    font-family: 'Montserrat', sans-serif;
     line-height: 1.1;
     word-wrap: break-word;
 }
@@ -60,7 +60,7 @@ h4 {
 }
 
 .logo-text {
-    font-family: 'Climate Crisis', sans-serif;
+    font-family: 'Poppins', sans-serif;
     font-size: 1.6rem;
     color: #ffffff;
     font-weight: 500;
@@ -303,14 +303,30 @@ h4 {
 }
 
 .step-badge {
-    color: var(--primary);
-    font-weight: 800;
-    font-size: 0.9rem;
+    font-family: 'Space Grotesk', sans-serif;
+    display: inline-block;
+    padding: 8px 18px;
+    font-size: 0.8rem;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 2px;
-    margin-bottom: 16px;
-    display: block;
+    letter-spacing: 1.5px;
+    color: white;
+
+    background: linear-gradient(135deg, #5865F2, #7c4dff);
+    border-radius: 999px;
+
+    box-shadow: 0 4px 15px rgba(88, 101, 242, 0.3);
+    transition: all 0.3s ease;
 }
+.step-badge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(88, 101, 242, 0.5);
+}
+
+
+
+
+
 
 .flow-content h3 {
     font-size: 3.2rem;
